@@ -14,4 +14,6 @@ O diagrama de projeto detalha a arquitetura do sistema com as seguintes adiçõe
 
 Nome dos integrantes:
 
-Mateus Fernandes de Araujo (RA: 10731058)
+Renan Dos Santos Jesus (RA: 10748027)
+Mateus Fernandes de Araujo (RA: 107310580)
+João Pedro Nascimento Simões (RA: 10427517)
