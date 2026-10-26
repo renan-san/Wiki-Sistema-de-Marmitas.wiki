@@ -4,7 +4,6 @@ Este diagrama representa o modelo de classes de projeto atualizado, incluindo as
 
 Diagrama de Classes de Projeto
 <img width="1509" height="822" alt="Captura de tela 2026-10-26 194315" src="https://github.com/user-attachments/assets/c5829fd1-e455-4e59-9063-772f9b813b1e" />
-ub.com/renan-san/Wiki-Sistema-de-Marmitas/blob/main/Diagrama_em_branco.pdf)
 
 ### Estrutura do Diagrama de Classes:
 O diagrama de projeto detalha a arquitetura do sistema com as seguintes adições:
