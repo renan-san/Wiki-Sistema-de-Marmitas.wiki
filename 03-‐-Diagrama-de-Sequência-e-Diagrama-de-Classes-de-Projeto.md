@@ -12,7 +12,7 @@ O diagrama de projeto detalha a arquitetura do sistema com as seguintes adiçõe
 *   **Entidades:** Classes fundamentais do negócio, como `Assinante`, `Assinatura`, `PlanoAssinatura`, `Pedido`, `ItemPedido` e `Pagamento`, possuindo métodos e tipos de dados estruturados.
 *   **Atores Externos:** Inclusão da classe `OperadoraCartaoCredito` (marcada com o estereótipo `<<external>>`), que é utilizada pela classe `Pagamento` para processar transações financeiras.
 
-Diagrama de Sequências
+### **Diagrama de Sequências**
 
 <img width="1337" height="393" alt="1" src="https://github.com/user-attachments/assets/f0040b48-1769-4814-942f-d6af25d855e1" />
 <img width="1333" height="365" alt="2" src="https://github.com/user-attachments/assets/fcfef17c-f370-404a-b69c-3bdf9ee42935" />
@@ -22,6 +22,6 @@ Diagrama de Sequências
 
 Nome dos integrantes:
 
-Renan Dos Santos Jesus (RA: 107480
+Renan Dos Santos Jesus (RA: 107480)
 Mateus Fernandes de Araujo (RA: 107310580)
 João Pedro Nascimento Simões (RA: 10427517)
